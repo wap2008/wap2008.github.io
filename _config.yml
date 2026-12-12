@@ -1,0 +1,2 @@
+exclude:
+  - admin/manage_games.py

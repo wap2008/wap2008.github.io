@@ -1,0 +1,1809 @@
+{
+  "noticeText": "祝您生活开心",
+  "qqGroup": "217400160",
+  "games": [
+    {
+      "gameId": "001",
+      "url": "https://xx.xlu233.com/",
+      "gameName": "(小鹿)梦想小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "002",
+      "url": "http://xy.n6game.cn/",
+      "gameName": "(妞妞)幻想西游",
+      "category": "wap"
+    },
+    {
+      "gameId": "003",
+      "isHot": 1,
+      "url": "http://txz.17xygame.cn",
+      "gameName": "地狱之门",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "004",
+      "url": "http://xyj.zuiwap.com",
+      "gameName": "(丫丫头)仙游记",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "005",
+      "url": "http://183.66.27.22:36366/",
+      "gameName": "魔界c",
+      "category": "wap"
+    },
+    {
+      "gameId": "006",
+      "url": "http://tmsg.n6game.cn/",
+      "gameName": "(妞妞游戏)天命三国",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "007",
+      "url": "http://tmsh.n6game.cn/",
+      "gameName": "(妞妞游戏)天命神话",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "008",
+      "url": "http://103.91.211.4:82/game.php?login",
+      "gameName": "(爱游网)天下",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "009",
+      "url": "http://202.189.5.13:9527/",
+      "gameName": "(爱游网)夺宝中华",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "010",
+      "gameName": "(冲灵)夺宝心法三区",
+      "url": "http://s3.dbwap.com/duobao/game",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "011",
+      "gameName": "(冲灵)夺宝道具区(已开源)",
+      "url": "http://dbwap.com/duobao/game",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "012",
+      "url": "http://game.lunhui7.com/3/lh/qq.jsp",
+      "gameName": "轮回Online",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "013",
+      "url": "http://zmxyjz.zuiwap.com/",
+      "gameName": "(柳哥)再梦西游",
+      "category": "wap"
+    },
+    {
+      "gameId": "014",
+      "url": "http://jwt.52youxi.net/",
+      "gameName": "新精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "015",
+      "url": "http://qqhome.cn/zlpt_qhome_consumer/vueWAP/game/gameInfo.html?id=786c7179",
+      "gameName": "(I8家园)御仙缘(原仙侣情缘)",
+      "category": "wap"
+    },
+    {
+      "gameId": "016",
+      "url": "https://mfhya.yiyutx.top/mfhyw/home/index.html",
+      "gameName": "(壹语)魔法花园",
+      "category": "wap"
+    },
+    {
+      "gameId": "016",
+      "url": "http://mfhya.yiyutx.top/mc/home/index.html#/pages/home/home",
+      "gameName": "(壹语)阳光牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "016",
+      "url": "http://mwxz.yiyutx.top/mwxz#/",
+      "gameName": "(壹语)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "017",
+      "url": "https://sea.pccsh.cn/Index/Index",
+      "gameName": "(探玩)驰骋四海",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "018",
+      "url": "http://fxwr.ppsea.com/",
+      "gameName": "(苏摩)非仙勿扰",
+      "category": "wap"
+    },
+    {
+      "gameId": "019",
+      "url": "http://ms.haixing8.cn/wml_wap2.php",
+      "gameName": "美色江山",
+      "isClassic": 1,
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "020",
+      "url": "http://dw.wapok.cn/",
+      "gameName": "ok帝王",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "021",
+      "url": "http://sh.caihonger.com/mainpc.html",
+      "gameName": "红颜水浒",
+      "isClassic": 1,
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "022",
+      "url": "http://www.tzsd8.com/",
+      "gameName": "同住时代",
+      "category": "wap"
+    },
+    {
+      "gameId": "023",
+      "url": "https://xiyou.obigame.com//",
+      "gameName": "(欧碧)西游记",
+      "category": "wap"
+    },
+    {
+      "gameId": "024",
+      "gameName": "神话Q传",
+      "url": "http://xuyuanwei.top/",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "025",
+      "url": "http://xzty.gunpi.cn/",
+      "gameName": "(风信子)侠之天缘",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "026",
+      "isHot": 1,
+      "url": "http://mcapp.z.qq.com/nc/cgi-bin/wap_farm_index?sid=c&amp;g_ut=1",
+      "gameName": "(腾讯)QQ农场",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "027",
+      "isHot": 1,
+      "url": "https://mcapp.z.qq.com/mc/cgi-bin/wap_pasture_index?sid=&amp;g_ut=1&amp;source=moka",
+      "gameName": "(腾讯)QQ牧场",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "028",
+      "isHot": 1,
+      "url": "http://dld.qzapp.z.qq.com/qpet/cgi-bin/phonepk?cmd=index&amp;channel=215",
+      "gameName": "(腾讯)大乐斗",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "029",
+      "url": "http://g1.1996game.cn/",
+      "gameName": "(情伤)暗界OL",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "030",
+      "url": "http://106.12.21.242/",
+      "gameName": "(情伤)神将OL",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "031",
+      "url": "https://mfkp.qzapp.z.qq.com/qshow/cgi-bin/wl_card_mainpage",
+      "gameName": "(腾讯)魔法卡片(文字版)",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "032",
+      "gameName": "(冲灵)夺宝心法一区(已开源)",
+      "url": "http://s.dbwap.com/duobao/game",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "033",
+      "url": "http://qxd.gunpi.cn/",
+      "gameName": "(风信子)群雄斗",
+      "category": "wap"
+    },
+    {
+      "gameId": "034",
+      "gameName": "(探玩)战国无双(公益服)",
+      "url": "https://tw.kexunkeji.cn/Home/Index",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "035",
+      "url": "https://wap.qiuniaoy.com/aicg/regist.php",
+      "gameName": "(秋鸟游戏)爱宠国",
+      "category": "wap"
+    },
+    {
+      "gameId": "036",
+      "url": "https://wap.qiuniaoy.com/hsl/qf.php",
+      "gameName": "(秋鸟游戏)幻兽录",
+      "category": "wap"
+    },
+    {
+      "gameId": "037",
+      "gameName": "(壹语)爱宠国",
+      "url": "http://116.62.123.233/jy/h5/index.html#/",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "038",
+      "url": "http://xxz.zuiwap.com",
+      "gameName": "(丫丫头)新侠传",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "039",
+      "gameName": "(探玩)升职记",
+      "url": "https://tw.kexunkeji.cn/Home/Index",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "040",
+      "url": "https://tw.kexunkeji.cn/Game/Index/Detail/1001",
+      "gameName": "(探玩)魔法花园",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "041",
+      "url": "https://tw.kexunkeji.cn/Game/Index/Detail/1003",
+      "gameName": "(探玩)欢乐庄园",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "043",
+      "url": "https://wap.qiuniaoy.com/szj/game/map.php",
+      "gameName": "(秋鸟游戏)职场记",
+      "category": "wap"
+    },
+    {
+      "gameId": "044",
+      "url": "https://wap.qiuniaoy.com/jsmc/game/map.php",
+      "gameName": "(秋鸟游戏)僵尸墓场",
+      "category": "wap"
+    },
+    {
+      "gameId": "045",
+      "url": "https://wap.qiuniaoy.com/aj/register.php",
+      "gameName": "(秋鸟游戏)傲剑",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "046",
+      "gameName": "(秋鸟游戏)三界风云录",
+      "url": "https://wap.qiuniaoy.com/sjfyl/register.php?js=c&amp;sex=0&amp;z=j",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "047",
+      "url": "http://zh.mxsjol.xin/game",
+      "gameName": "冒险世界(纵横四海)",
+      "category": "wap"
+    },
+    {
+      "gameId": "048",
+      "url": "http://xy.n8me.cn/",
+      "gameName": "火神西游",
+      "category": "wap"
+    },
+    {
+      "gameId": "049",
+      "gameName": "(丫丫头)枭雄",
+      "url": "http://hero.zuiwap.com/enter_game.do?game_host=g518",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "050",
+      "url": "http://qqhome.cn/zlpt_qhome_consumer/vueWAP/game/gameInfo.html?id=63796863",
+      "gameName": "(I8家园)穿越皇朝",
+      "category": "wap"
+    },
+    {
+      "gameId": "051",
+      "url": "http://qqhome.cn/zlpt_qhome_consumer/vueWAP/game/gameInfo.html?id=787a7179",
+      "gameName": "(I8家园)星座情缘",
+      "category": "wap"
+    },
+    {
+      "gameId": "052",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=4",
+      "gameName": "(I8家园)精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "053",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=1",
+      "gameName": "(I8家园)御剑飞仙",
+      "category": "wap"
+    },
+    {
+      "gameId": "054",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=8",
+      "gameName": "(I8家园)阳光牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "055",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=29",
+      "gameName": "(I8家园)龙战天下",
+      "category": "wap"
+    },
+    {
+      "gameId": "056",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=18",
+      "gameName": "(I8家园)召唤之王",
+      "category": "wap"
+    },
+    {
+      "gameId": "057",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=19",
+      "gameName": "(I8家园)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "058",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=23",
+      "gameName": "(I8家园)修真天下-修仙服",
+      "category": "wap"
+    },
+    {
+      "gameId": "059",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=14",
+      "gameName": "(I8家园)修真天下-修真服",
+      "category": "wap"
+    },
+    {
+      "gameId": "060",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=30",
+      "gameName": "(I8家园)修真天下-修神服",
+      "category": "wap"
+    },
+    {
+      "gameId": "061",
+      "url": "https://www.uc9game.com/",
+      "gameName": "(兄弟萌)水浒文字版(原大话水浒) ",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "062",
+      "url": "https://dtjy.asd.red/gamearea?gid=1001",
+      "gameName": "(旦腾家园)古惑世界(英雄OL) ",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "063",
+      "gameName": "(小虾米)幻想西游",
+      "url": "http://xy.xiaoxm.cn/",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "064",
+      "gameName": "(小虾米)玛法传奇",
+      "url": "http://m.xiaoxm.cn/game/home_mfcq",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "065",
+      "gameName": "(小虾米)穿越武侠",
+      "url": "http://m.xiaoxm.cn/game/home_cywx",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "066",
+      "gameName": "(小虾米)虾米封神",
+      "url": "http://m.xiaoxm.cn/game/home_xmfs",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "067",
+      "gameName": "(小虾米)盛世仙魔",
+      "url": "http://m.xiaoxm.cn/game/home_ssxm",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "068",
+      "gameName": "(小虾米)梦想论道",
+      "url": "http://m.xiaoxm.cn/game/home_mxld",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "069",
+      "url": "http://txqq789.com/login/yxdl.aspx?bt=1",
+      "gameName": "(特讯家园)神兽英雄",
+      "category": "wap"
+    },
+    {
+      "gameId": "070",
+      "url": "http://txqq789.com/login/yxdl.aspx?bt=2",
+      "gameName": "(特讯家园)僵尸墓场",
+      "category": "wap"
+    },
+    {
+      "gameId": "071",
+      "url": "http://txqq789.com/login/yxdl.aspx?bt=3",
+      "gameName": "(特讯家园)精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "072",
+      "url": "http://txqq789.com/game/garden/",
+      "gameName": "(特讯家园)魔法花园",
+      "category": "wap"
+    },
+    {
+      "gameId": "073",
+      "url": "http://txqq789.com/game/farm/",
+      "gameName": "(特讯家园)开心农场",
+      "category": "wap"
+    },
+    {
+      "gameId": "074",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_131",
+      "gameName": "(火山家园/驭火家园)新战国",
+      "category": "wap"
+    },
+    {
+      "gameId": "075",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_130",
+      "gameName": "(火山家园/驭火家园)新召唤",
+      "category": "wap"
+    },
+    {
+      "gameId": "076",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_114",
+      "gameName": "(火山家园/驭火家园)QQ战国",
+      "category": "wap"
+    },
+    {
+      "gameId": "077",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=103_123",
+      "gameName": "(火山家园/驭火家园)纵横四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "078",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_109",
+      "gameName": "(火山家园/驭火家园)召唤二区",
+      "category": "wap"
+    },
+    {
+      "gameId": "079",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_103",
+      "gameName": "(火山家园/驭火家园)修真天下",
+      "category": "wap"
+    },
+    {
+      "gameId": "080",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_105",
+      "gameName": "(火山家园/驭火家园)召唤之王",
+      "category": "wap"
+    },
+    {
+      "gameId": "081",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_107",
+      "gameName": "(火山家园/驭火家园)醉武侠",
+      "category": "wap"
+    },
+    {
+      "gameId": "082",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_101",
+      "gameName": "(火山家园/驭火家园)星月谷牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "083",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_119",
+      "gameName": "(火山家园/驭火家园)山门",
+      "category": "wap"
+    },
+    {
+      "gameId": "084",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_104",
+      "gameName": "(火山家园/驭火家园)魔法花园",
+      "category": "wap"
+    },
+    {
+      "gameId": "085",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_106",
+      "gameName": "(火山家园/驭火家园)星光牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "086",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_115",
+      "gameName": "(火山家园/驭火家园)精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "087",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=101_118",
+      "gameName": "(火山家园/驭火家园)召唤之王·龙族降临",
+      "category": "wap"
+    },
+    {
+      "gameId": "088",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=103_111",
+      "gameName": "(火山家园/驭火家园)二战风云",
+      "category": "wap"
+    },
+    {
+      "gameId": "089",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=104_116",
+      "gameName": "(火山家园/驭火家园)神兽英雄",
+      "category": "wap"
+    },
+    {
+      "gameId": "090",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=105_113",
+      "gameName": "(火山家园/驭火家园)仙缘勿扰",
+      "category": "wap"
+    },
+    {
+      "gameId": "091",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=107_122",
+      "gameName": "(火山家园/驭火家园)新精武",
+      "category": "wap"
+    },
+    {
+      "gameId": "092",
+      "url": "http://www.5iwapgame.com/game/enterGame.go?id=104_112",
+      "gameName": "(火山家园/驭火家园)僵尸墓场",
+      "category": "wap"
+    },
+    {
+      "gameId": "093",
+      "gameName": "功夫夺宝",
+      "url": "http://121.62.61.44:8000/login",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "094",
+      "url": "https://gs.ilovewap.com/",
+      "gameName": "怪兽仙境(已开源)",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "095",
+      "gameName": "(冲灵)夺宝心法二区",
+      "url": "http://duobao2.vip/duobao/game",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "096",
+      "gameName": "(冲灵)夺宝小虾米区",
+      "url": "http://dbwap.com/zhanglogin/ZhangLoginPre",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "097",
+      "gameName": "(冲灵)夺宝有乐趣区",
+      "url": "http://dbwap.com/zhanglogin2/ZhangLoginPre",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "098",
+      "gameName": "(果子)封神一区-玄奇世界",
+      "url": "http://117.34.212.59:9999/login.php",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "099",
+      "gameName": "(果子)封神二区-封神传奇",
+      "url": "http://114.96.89.229:9999/login.php",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "100",
+      "gameName": "(果子)封神三区-山海战纪",
+      "url": "http://60.188.247.127:86/login.php",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "101",
+      "gameName": "(果子)夺宝-笑傲江湖",
+      "url": "http://103.91.211.150:82/game.php?login",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "102",
+      "gameName": "(果子)夺宝-风云际会",
+      "url": "http://125.77.165.162:82/game.php?login",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "103",
+      "gameName": "(蜜瓜)愤怒小鸟OL",
+      "url": "http://migua.ssdgame.net/game/gamedetail.do?gid=10009",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "104",
+      "gameName": "(蜜瓜)小鸟情人",
+      "url": "http://migua.ssdgame.net/game/gamedetail.do?gid=10000",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "105",
+      "gameName": "(蜜瓜)小鸟情人九游",
+      "url": "http://migua.ssdgame.net/game/gamedetail.do?gid=10005",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "106",
+      "gameName": "(蜜瓜)疯狂的小鸟",
+      "url": "http://migua.ssdgame.net/game/gamedetail.do?gid=10010",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "107",
+      "url": "http://yxjz.zuiwap.com/",
+      "gameName": "(丫丫头)英雄OL",
+      "category": "wap"
+    },
+    {
+      "gameId": "108",
+      "url": "http://fysgjz.zuiwap.com/",
+      "gameName": "(丫丫头)风云三国",
+      "category": "wap"
+    },
+    {
+      "gameId": "109",
+      "url": "http://kzjz.zuiwap.com/",
+      "gameName": "(丫丫头)重装抗战",
+      "isClassic": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "110",
+      "url": "http://kz.zuiwap.com/",
+      "gameName": "(丫丫头)时空特工",
+      "category": "wap"
+    },
+    {
+      "gameId": "111",
+      "url": "http://mhwljz.zuiwap.com/",
+      "gameName": "(丫丫头)梦幻武林",
+      "category": "wap"
+    },
+    {
+      "gameId": "112",
+      "url": "http://124.221.224.56:3000/",
+      "gameName": "西游Q传之混战三界",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "113",
+      "url": "https://sh.wap.xyz/",
+      "gameName": "(wapxyz)神话Q传",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "114",
+      "gameName": "(wapxyz)永恒魔法(外)",
+      "url": "http://wap.wap.xyz/game/view?id=3",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "115",
+      "url": "http://wap.missu.fun/login.html",
+      "gameName": "纵横西游(西游释厄传)",
+      "category": "wap"
+    },
+    {
+      "gameId": "116",
+      "url": "http://g1.guaji321.cn/",
+      "gameName": "(妞妞)魔渊之刃",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "117",
+      "url": "http://192x.com/",
+      "gameName": "侠客行(文字江湖)",
+      "category": "wap"
+    },
+    {
+      "gameId": "118",
+      "url": "http://m.xmfs.art/",
+      "gameName": "(玉龙社区)虾米封神",
+      "category": "wap"
+    },
+    {
+      "gameId": "119",
+      "url": "http://m.xmfs.art/",
+      "gameName": "(玉龙社区)穿越武侠",
+      "category": "wap"
+    },
+    {
+      "gameId": "120",
+      "url": "http://m.xmfs.art/",
+      "gameName": "(玉龙社区)梦想论道",
+      "category": "wap"
+    },
+    {
+      "gameId": "121",
+      "url": "http://m.xmfs.art/",
+      "gameName": "(玉龙社区)虾米英雄",
+      "category": "wap"
+    },
+    {
+      "gameId": "122",
+      "url": "http://m.fysq.cc/game/home_hxxy2",
+      "gameName": "(风也社区)幻想西游",
+      "category": "wap"
+    },
+    {
+      "gameId": "123",
+      "url": "http://m.fysq.cc/game/home_qnzz",
+      "gameName": "(风也社区)天机OL",
+      "category": "wap"
+    },
+    {
+      "gameId": "124",
+      "url": "http://m.ssxm.cc/",
+      "gameName": "(畅玩社区)玛法传奇",
+      "category": "wap"
+    },
+    {
+      "gameId": "125",
+      "url": "http://m.ssxm.cc/",
+      "gameName": "(畅玩社区)盛世仙魔",
+      "category": "wap"
+    },
+    {
+      "gameId": "126",
+      "url": "http://yxol.99wap.cn/",
+      "gameName": "(九九社区)英雄OL",
+      "category": "wap"
+    },
+    {
+      "gameId": "127",
+      "isHot": 1,
+      "url": "http://antchensw.cn:48081/login",
+      "gameName": "(蟹老板)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "128",
+      "url": "http://bb.tqjy666.com:10005/wind/public/out/gameview/game_id/2.html",
+      "gameName": "(天穹家园)二战风云",
+      "category": "wap"
+    },
+    {
+      "gameId": "129",
+      "url": "http://bb.tqjy666.com:10005/wind/public/out/gameview/game_id/3.html",
+      "gameName": "(天穹家园)抗日风云",
+      "category": "wap"
+    },
+    {
+      "gameId": "130",
+      "url": "http://bb.tqjy666.com:10005/wind/public/out/gameview/game_id/4.html",
+      "gameName": "(天穹家园)精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "131",
+      "url": "http://bb.tqjy666.com:10005/wind/public/out/gameview/game_id/5.html",
+      "gameName": "(天穹家园)魔法花园",
+      "category": "wap"
+    },
+    {
+      "gameId": "132",
+      "url": "http://bb.tqjy666.com:10005/wind/public/out/gameview/game_id/6.html",
+      "gameName": "(天穹家园)古墓迷城",
+      "category": "wap"
+    },
+    {
+      "gameId": "133",
+      "gameName": "全民穿越",
+      "url": "http://www.qmcw.top/",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "134",
+      "gameName": "(球球)小鸟情人",
+      "url": "http://xyo.aspoir.top/login",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "135",
+      "url": "http://8.140.59.226/login.jsp",
+      "gameName": "斗罗大陆",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "136",
+      "url": "https://3gqq.zone/login",
+      "gameName": "非缘勿扰",
+      "category": "wap"
+    },
+    {
+      "gameId": "137",
+      "url": "http://150.138.73.189:9999/game.php?index",
+      "gameName": "逐梦江湖(英雄OL)",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "138",
+      "url": "http://36.212.55.28:8090/xiongba/app?page=Login",
+      "gameName": "雄霸OL",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "139",
+      "url": "http://61.184.12.43:9527/",
+      "gameName": "(纵横文游)封神西游-纵横三界(封妖师)",
+      "category": "wap"
+    },
+    {
+      "gameId": "140",
+      "url": "http://60.204.249.200:6789/login.html",
+      "gameName": "纵横西游",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "141",
+      "isHot": 1,
+      "url": "http://hjsh1.tshen.net/index.html",
+      "gameName": "怀旧四海",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "142",
+      "url": "http://42.193.237.142",
+      "gameName": "(Heiha)小小鸟老区(小鸟情人)",
+      "category": "wap"
+    },
+    {
+      "gameId": "143",
+      "url": "http://43.139.92.32",
+      "gameName": "(Heiha)小小鸟新区(小鸟情人)",
+      "category": "wap"
+    },
+    {
+      "gameId": "144",
+      "url": "http://82.157.255.108/login",
+      "gameName": "(球球)愤怒小鸟",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "145",
+      "url": "http://82.157.249.185/login",
+      "gameName": "(球球)愤怒小鸟",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "146",
+      "url": "http://14.103.189.111:9888/yuanqi/login",
+      "gameName": "缘起四海",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "147",
+      "url": "http://150.138.72.103:9999/login",
+      "gameName": "魔界之门-地狱c",
+      "category": "wap"
+    },
+    {
+      "gameId": "148",
+      "url": "http://111.170.36.195:57891/dl",
+      "gameName": "魔界三",
+      "category": "wap"
+    },
+    {
+      "gameId": "149",
+      "url": "http://117.72.123.195/wap/login.html",
+      "gameName": "(小仙)梦想美食小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "150",
+      "url": "http://150.138.92.30:3000/game.php?index",
+      "gameName": "(纵横文游)江湖OL/英雄OL",
+      "category": "wap"
+    },
+    {
+      "gameId": "151",
+      "url": "http://43.242.194.31:8888/",
+      "gameName": "(纵横文游)纵横夺宝",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "152",
+      "url": "http://43.242.194.58:3000/",
+      "gameName": "(纵横文游)纵横天下",
+      "category": "wap"
+    },
+    {
+      "gameId": "153",
+      "url": "http://202.189.8.31:9527/",
+      "gameName": "(纵横文游)纵横四海2",
+      "category": "wap"
+    },
+    {
+      "gameId": "154",
+      "url": "http://gztx.texunjiayuan.com/bfgcldzc.aspx",
+      "gameName": "(特讯家园)国战天下",
+      "category": "wap"
+    },
+    {
+      "gameId": "155",
+      "url": "https://2gqq.com/game/xxjy/index.html",
+      "gameName": "(2G家园网)qq幻想西游",
+      "category": "wap"
+    },
+    {
+      "gameId": "156",
+      "url": "https://www.2gqq.com/home/details_cw.aspx",
+      "gameName": "(2G家园网)爱宠国",
+      "category": "wap"
+    },
+    {
+      "gameId": "157",
+      "url": "https://www.2gqq.com/home/details_zh.html",
+      "gameName": "(2G家园网)QQ家园召唤之王",
+      "category": "wap"
+    },
+    {
+      "gameId": "158",
+      "url": "https://www.2gqq.com/home/details_hy.html",
+      "gameName": "(2G家园网)魔法花园",
+      "category": "wap"
+    },
+    {
+      "gameId": "159",
+      "url": "https://www.2gqq.com/home/details_yg.html",
+      "gameName": "(2G家园网)阳光牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "160",
+      "url": "https://www.2gqq.com/home/details_xz.aspx",
+      "gameName": "(2G家园网)修真天下",
+      "category": "wap"
+    },
+    {
+      "gameId": "161",
+      "url": "http://hsxy.n8me.cn/",
+      "gameName": "(n8me)幻想西游怀旧 (宠物超强版)",
+      "category": "wap"
+    },
+    {
+      "gameId": "162",
+      "url": "http://xx.n8me.cn/",
+      "gameName": "(n8me)寻仙",
+      "category": "wap"
+    },
+    {
+      "gameId": "163",
+      "url": "http://xxz.n8me.cn/",
+      "gameName": "(n8me)乱世枭雄",
+      "category": "wap"
+    },
+    {
+      "gameId": "164",
+      "url": "http://xy.iwangame.top/tdcq_player/login/",
+      "gameName": "(爱玩游戏社区)幻想西游-怀旧版",
+      "category": "wap"
+    },
+    {
+      "gameId": "165",
+      "url": "https://sh.magnisoft.cn/",
+      "gameName": "烽烟云起(原美色江山)",
+      "category": "wap"
+    },
+    {
+      "gameId": "166",
+      "url": "http://ms.17mp.cn/login.jsp",
+      "gameName": "冒泡三国闯荡一区",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "167",
+      "url": "http://ms1.17mp.cn/login.jsp",
+      "gameName": "冒泡三国经典二区",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "168",
+      "url": "http://17mp.cn/login1.jsp",
+      "gameName": "冒泡铁血屠龙血战一区 ",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "169",
+      "url": "http://jy.17mp.cn/login.jsp",
+      "gameName": "冒泡铁血屠龙涅槃二区",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "170",
+      "url": "http://fh.17mp.cn/login.jsp",
+      "gameName": "冒泡烽火江山",
+      "category": "wap"
+    },
+    {
+      "gameId": "171",
+      "url": "http://wx.17mp.cn/login.jsp",
+      "gameName": "冒泡武侠",
+      "isStop": 1,
+      "category": "wap"
+    },
+    {
+      "gameId": "172",
+      "url": "https://game.yonghengking.com/denglu",
+      "gameName": "永恒帝王",
+      "category": "wap"
+    },
+    {
+      "gameId": "173",
+      "url": "http://110.41.156.223/cafe.html",
+      "gameName": "(巨居岛)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "174",
+      "url": "http://110.41.156.223/mpet/goin/mydogadd.html",
+      "gameName": "(巨居岛)爱宠国",
+      "category": "wap"
+    },
+    {
+      "gameId": "175",
+      "url": "http://110.41.156.223/overlord.html",
+      "gameName": "(巨居岛)武林萌主",
+      "category": "wap"
+    },
+    {
+      "gameId": "176",
+      "url": "http://114.66.59.216:8888/",
+      "gameName": "魔界2-黎明",
+      "category": "wap"
+    },
+    {
+      "gameId": "177",
+      "url": "http://fysg.n6game.cn/",
+      "gameName": "游梦风云三国",
+      "category": "wap"
+    },
+    {
+      "gameId": "178",
+      "url": "http://tmsg2.n6game.cn/",
+      "gameName": "游梦天命三国2",
+      "category": "wap"
+    },
+    {
+      "gameId": "179",
+      "url": "https://wap.qiuniaoy.com/mwxz/game/map.php",
+      "gameName": "(秋鸟游戏)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "180",
+      "url": "https://wap.qiuniaoy.com/szjczb/game/map.php",
+      "gameName": "(秋鸟游戏)升职记(重制版)",
+      "category": "wap"
+    },
+    {
+      "gameId": "181",
+      "url": "https://wap.qiuniaoy.com/shfy/game/map.php",
+      "gameName": "(秋鸟游戏)商海风云",
+      "category": "wap"
+    },
+    {
+      "gameId": "182",
+      "url": "https://newbjy.cn/gamehome?gid=1001",
+      "gameName": "(牛宝家园)古惑世界(英雄OL)",
+      "category": "wap"
+    },
+    {
+      "gameId": "183",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/7.html",
+      "gameName": "(天穹家园)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "184",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/11.html",
+      "gameName": "(天穹家园)纵横四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "185",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/10.html",
+      "gameName": "(天穹家园)阳光牧场",
+      "category": "wap"
+    },
+    {
+      "gameId": "186",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/18.html",
+      "gameName": "(天穹家园)二战：全球攻势",
+      "category": "wap"
+    },
+    {
+      "gameId": "187",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/17.html",
+      "gameName": "(天穹家园)召唤之王",
+      "category": "wap"
+    },
+    {
+      "gameId": "188",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/15.html",
+      "gameName": "(天穹家园)梦幻都市",
+      "category": "wap"
+    },
+    {
+      "gameId": "189",
+      "url": "http://bb.tqjy666.com:10005/out/gameview/game_id/19.html",
+      "gameName": "(天穹家园)抢车位",
+      "category": "wap"
+    },
+    {
+      "gameId": "190",
+      "url": "http://182.92.150.3:8081/server/server.php",
+      "gameName": "魔界online",
+      "category": "wap"
+    },
+    {
+      "gameId": "191",
+      "url": "http://175.178.163.210:10086/yuanqi/login",
+      "gameName": "沧澜纵横四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "191",
+      "url": "http://202.189.6.50:5888/",
+      "gameName": "永乐四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "191",
+      "url": "http://150.138.84.146:16666/",
+      "gameName": "梦回四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "192",
+      "url": "http://fysg.xyz/",
+      "gameName": "油条风云三国",
+      "category": "wap"
+    },
+    {
+      "gameId": "193",
+      "url": "http://61.160.223.86:8001/",
+      "gameName": "哆哆_纵横四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "194",
+      "url": "http://43.248.117.205:9999/simon/login",
+      "gameName": "西蒙四海",
+      "category": "wap"
+    },
+    {
+      "gameId": "195",
+      "gameName": "美味小镇·时光",
+      "url": "https://town.mibloom.com/",
+      "category": "wap"
+    },
+    {
+      "gameId": "196",
+      "gameName": "美味小镇：重生",
+      "url": "https://game.delicious.trade/login",
+      "category": "wap"
+    },
+    {
+      "gameId": "197",
+      "url": "http://town.pccsh.com/",
+      "gameName": "(3GQQ家园社区)美味小镇",
+      "category": "wap"
+    },
+    {
+      "gameId": "198",
+      "url": "https://jw.3gqqjy.com/jwt/index",
+      "gameName": "精武堂",
+      "category": "wap"
+    },
+    {
+      "gameId": "199",
+      "url": "http://fs2.yunmenga.cn:9527/",
+      "gameName": "封神西游-奇迹世界",
+      "category": "wap"
+    },
+    {
+      "gameId": "200",
+      "url": "https://smalllemon.online/portal",
+      "gameName": "剑侠风云Online",
+      "category": "wap"
+    },
+    {
+      "gameId": "201",
+      "url": "https://appimg.qq.com/cardhd/cardh5/index.html?gamepf=wb",
+      "gameName": "(腾讯)魔法卡片(H5版)",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "202",
+      "url": "https://appimg2.qq.com/cardhd/Index.html",
+      "gameName": "(腾讯)魔法卡片触屏版(H5版)",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "203",
+      "url": "https://qq7g.com/game/gameInfo.action?gameConfigId=27",
+      "gameName": "(I8家园)魔法花园(H5版)",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "204",
+      "isHot": 1,
+      "url": "http://mh.uuuyx.com/",
+      "gameName": "迷你梦幻(H5)",
+      "isClassic": 1,
+      "category": "h5-web"
+    },
+    {
+      "gameId": "205",
+      "isHot": 1,
+      "url": "http://www.frogeyes.com.cn:5555/login",
+      "gameName": "谁与争锋(H5版)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "206",
+      "url": "http://124.222.119.19/",
+      "gameName": "江湖论道(mud)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "207",
+      "url": "https://appimg.qq.com/happyfarm/unity/web/index/release/index.html?",
+      "gameName": "QQ农场(H5版)",
+      "isClassic": 1,
+      "category": "h5-game"
+    },
+    {
+      "gameId": "208",
+      "isHot": 1,
+      "url": "http://www.wamud.com/",
+      "gameName": "武神传说(mud)",
+      "isClassic": 1,
+      "category": "h5-web"
+    },
+    {
+      "gameId": "209",
+      "isHot": 1,
+      "url": "http://www.wsmud2.com/",
+      "gameName": "武神传说2(mud)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "210",
+      "url": "http://db.17xygame.cn/",
+      "gameName": "夺宝中华(h5,mud,007版)",
+      "category": "h5-game",
+      "isStop": 1
+    },
+    {
+      "gameId": "211",
+      "url": "http://www.3kworlds.com/anicca/index.html",
+      "gameName": "anica安尼卡",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "212",
+      "url": "http://dbtx.aiwanaiyou.com/#/pages/auth/home",
+      "gameName": "夺宝天下群侠传",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "213",
+      "url": "https://qunxiagame.com/register",
+      "gameName": "群侠传江湖",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "214",
+      "url": "http://sgcq.uuuyx.com/",
+      "gameName": "三国传奇h5",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "215",
+      "url": "https://yisanguo.net/r",
+      "gameName": "异三国",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "216",
+      "url": "https://sh.kongzhong.online/login",
+      "gameName": "山鸡四海(纵横四海)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "217",
+      "url": "https://tw.qhylri.fun/moee/",
+      "gameName": "宠物养成",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "218",
+      "url": "http://123.60.35.205/jianghu/",
+      "gameName": "文字江湖",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "219",
+      "url": "https://hkingauditore.github.io/civ-game/",
+      "gameName": "哈耶克的文明：市场经济",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "220",
+      "url": "https://gityxs.github.io/tldhwmb/",
+      "gameName": "铁轨帝国",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "221",
+      "url": "http://45.125.45.5:21580/",
+      "gameName": "魔界2文字",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "222",
+      "url": "https://www.mygamero.icu/game/",
+      "gameName": "idlerathena(RO放置)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "223",
+      "url": "https://114.132.150.68/login",
+      "gameName": "抓个宠物来打工",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "224",
+      "url": "https://g1tyx.github.io/factory-works-idle/",
+      "gameName": "工厂运行放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "225",
+      "url": "https://www-5d3.pages.dev/",
+      "gameName": "乱世江湖",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "226",
+      "url": "https://www.axureshow.com/project/CHKgs4sZ/",
+      "gameName": "星铸",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "227",
+      "url": "https://uw.910210.xyz/login",
+      "gameName": "放置：宇宙大战",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "228",
+      "url": "https://qingyunkeji.art/game/",
+      "gameName": "魔墟(地域之门)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "229",
+      "url": "https://dw.21wap.cn/login.html",
+      "gameName": "三国霸主",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "230",
+      "url": "https://game.fishidle.com",
+      "gameName": "摸鱼放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "231",
+      "url": "https://139.224.253.173/",
+      "gameName": "暗沙编年史",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "232",
+      "url": "https://xiugexian.pages.dev/",
+      "gameName": "挂机修个仙",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "233",
+      "url": "https://partyscape.club/",
+      "gameName": "PartyScape",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "234",
+      "url": "https://g8hh666.github.io/zero-rpg/",
+      "gameName": "zero-rpg",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "235",
+      "url": "https://dl.guajiwenzi.com/",
+      "gameName": "无限传奇大陆",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "236",
+      "url": "https://dsponline.cn/",
+      "gameName": "DSP极简网络",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "237",
+      "url": "https://idle-world.pages.dev/",
+      "gameName": "艾泽拉斯公会物语",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "238",
+      "url": "http://mir.uuuyx.com/fzcq.html?server=5",
+      "gameName": "放置传奇",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "239",
+      "url": "https://build.wenzi.games/",
+      "gameName": "我的装备不可能这么强",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "240",
+      "url": "http://124.220.197.231:3000/",
+      "gameName": "那些年我们刷过的图",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "241",
+      "url": "http://auuua.qeeeu.cn/login/login",
+      "gameName": "召唤之王幻想版",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "242",
+      "url": "https://luobochuanqi.top/",
+      "gameName": "萝卜传说",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "243",
+      "url": "https://zhl666233.github.io/KittyToy/",
+      "gameName": "Kittytoy",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "244",
+      "url": "https://www.acagarden.site/login",
+      "gameName": "青禾小镇",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "245",
+      "url": "https://grim.idleinfinity.cn/",
+      "gameName": "恐怖黎明放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "246",
+      "url": "https://mxd.ltnidle.cn/login",
+      "gameName": "MapleStory Idle - 冒险岛挂机",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "247",
+      "url": "http://catidle.xyz/login",
+      "gameName": "CatIdle - 放置冒险",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "248",
+      "url": "https://stock.xxapi.icu/login",
+      "gameName": "朋友圈社区",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "249",
+      "url": "https://jz.faith.wang/",
+      "gameName": "九州修仙录",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "250",
+      "url": "https://gold.pfpmc.top:48018/",
+      "gameName": "银河QB放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "251",
+      "url": "https://web.idle-mmo.com/?ref=IMMO1812/",
+      "gameName": "IdleMMO",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "252",
+      "url": "https://melvoridle.com/",
+      "gameName": "梅尔沃放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "253",
+      "url": "https://web.simple-mmo.com/login/credentials",
+      "gameName": "SimpleMMO",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "254",
+      "url": "https://www.milkywayidle.com/",
+      "gameName": "银河牛奶放置",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "255",
+      "url": "https://g8hh666.github.io/anheiguaji/",
+      "gameName": "挂机破坏神",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "256",
+      "url": "https://pokeisaac.com/",
+      "gameName": "Pokeisaac",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "257",
+      "url": "https://www.galaxyship.online/",
+      "gameName": "星际漂流",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "258",
+      "url": "http://xb.wapwzyx.online:3000/",
+      "gameName": "雄霸",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "259",
+      "url": "https://ling.muge.info/",
+      "gameName": "灵界LingVerse",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "301",
+      "url": "http://card.show.qq.com/",
+      "gameName": "(腾讯)魔法卡片(Flash版)",
+      "isClassic": 1,
+      "category": "flash"
+    },
+    {
+      "gameId": "401",
+      "isHot": 1,
+      "url": "https://dos.zczc.cz/",
+      "gameName": "在线DOS游戏",
+      "category": "other"
+    },
+    {
+      "gameId": "402",
+      "url": "http://lchx.shanliulian.com/1/",
+      "gameName": "龙城幻想(网页版)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "403",
+      "url": "https://www.idleinfinity.cn/Home/Login?ReturnUrl=%2F",
+      "gameName": "挂机无止境(网页版)",
+      "isClassic": 1,
+      "category": "h5-web"
+    },
+    {
+      "gameId": "404",
+      "url": "https://poe.faith.wang/login",
+      "gameName": "放置POE(网页版)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "405",
+      "url": "http://yx.uor2.com/",
+      "gameName": "拜游网三国英雄传(网页版)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "406",
+      "url": "http://sg.youxiren.cn/",
+      "gameName": "游戏人热血三国群英(网页版)",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "407",
+      "gameName": "匿名修仙1",
+      "url": "http://nm1.fmo.re/home/index",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "408",
+      "gameName": "匿名修仙2",
+      "url": "http://nm.fmo.re/home/index",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "409",
+      "gameName": "永诀长生",
+      "url": "http://1.15.75.55/",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "410",
+      "gameName": "OGame-Vue-Ts",
+      "url": "https://ogame-vue-ts.wenzi.games/#/",
+      "category": "h5-web"
+    },
+    {
+      "gameId": "411",
+      "url": "https://appimg.qq.com/happyfarm/unity/web/index/release/index.html",
+      "gameName": "QQ农牧场",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "412",
+      "url": "http://61.147.247.8:12668/",
+      "gameName": "小西天扫怪II",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "413",
+      "url": "https://stein.world/",
+      "gameName": "酒杯世界",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "414",
+      "url": "https://taongafarm.com/cn/",
+      "gameName": "塔翁加：岛屿农场",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "415",
+      "url": "https://fxh5.ppsea.com/index.html?channelId=2",
+      "gameName": "新非仙勿扰",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "416",
+      "url": "https://pet.miiida.com/",
+      "gameName": "宠物派",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "417",
+      "url": "https://pkhunt.online/zh",
+      "gameName": "宝可梦放置",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "418",
+      "url": "https://deepveinidle.com/",
+      "gameName": "Deep Vein Idle",
+      "category": "h5-game"
+    },
+    {
+      "gameId": "302",
+      "gameName": "开心大富翁(抢车位)",
+      "url": "https://qcw.fengyundu.com/ws/",
+      "category": "flash"
+    },
+    {
+      "gameId": "303",
+      "gameName": "美食大战老鼠",
+      "url": "https://my.4399.com/yxmsdzls/wd-air",
+      "category": "flash"
+    },
+    {
+      "gameId": "501",
+      "gameName": "魔界1-征途",
+      "url": "http://114.107.236.24:8878",
+      "category": "wap"
+    },
+    {
+      "gameId": "419",
+      "gameName": "神界(魔界)",
+      "url": "http://121.40.130.138:8080/",
+      "category": "wap"
+    }
+  ]
+}
