@@ -5,7 +5,7 @@
     <meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
     <meta content="IE=edge" http-equiv="X-UA-Compatible">
     <meta content="wap导航,文字游戏,wapgame,游戏导航,wap文字游戏,梦想小镇,美味小镇,夺宝江湖,仙游记,魔界,爱宠国,精武堂,纵横四海,魔法花园,西游记,召唤之王" name="keywords">
-    <meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
     <meta content="yes" name="apple-mobile-web-app-capable">
     <meta content="yes" name="mobile-web-app-capable">
     <meta content="telphone=no,email=no" name="format-detection">
@@ -14,66 +14,28 @@
     <meta content="portrait" name="x5-orientation">
     <title>WAP123游戏导航</title>
     <link href="./assets/style.css" rel="stylesheet">
-    <style>
-        input[type="text"]{
-            border: 1px solid rebeccapurple;
-            font-size: 16px;
-            padding: 10px 10px;
-            margin: 5px 0;
-            width: 100%;
-            box-sizing: border-box;
-            background-color: transparent;
-        }
-        input[type="text"]:focus{
-            outline: none;
-        }
-        .game-id{
-            background-color: darkred;
-            color: white;
-            box-sizing: border-box;
-            border: 2px solid lightcoral;
-            padding: 2px 6px;
-        }
-        .notice{
-            animation: bgColorChange 10s infinite alternate;
-        }
-        @keyframes bgColorChange {
-            0% {
-                background-color: #FFF;
-                color: #000;
-            }
-            50% {
-                background-color: #888;
-                color: #333;
-            }
-            100% {
-                background-color: #000;
-                color: #FFF;
-            }
-        }
-
-        .game-tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px; margin: 5px 0 10px; padding: 3px; background: #c9e8ff; border: 1px solid #9ed0f1; }
-        .game-tab { min-width: 0; min-height: 40px; padding: 6px 3px; border: 1px solid #9ed0f1; border-radius: 2px; background: #f4faff; box-shadow: inset 0 1px #fff; color: #234b64; font: inherit; font-size: .88rem; line-height: 1.25; white-space: normal; cursor: pointer; }
-        .game-tab:hover { background: #e2f3fd; }
-        .game-tab.active { border-color: #5d9fc4; background: #9ed0f1; box-shadow: inset 0 1px #d8efff, inset 0 -2px #78b6dc; color: #173e56; font-weight: bold; }
-        .game-tab:focus-visible { outline: 2px solid #176b87; outline-offset: 2px; }
-        .empty-list { padding: 8px 2px; color: #666; }
-        @media (max-width: 480px) { .game-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-    </style>
 </head>
 
 <body>
+    <!-- <header class="site-header">
+        <h1 class="site-title">WAP123 游戏导航</h1>
+        <p class="site-subtitle">精选网页游戏 · 即点即玩</p>
+    </header> -->
     <nav class="game-tabs" role="tablist" aria-label="游戏分类">
-        <button class="game-tab active" type="button" role="tab" aria-selected="true" data-category="all" onclick="setCategory('all')">全部</button>
-        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="wap" onclick="setCategory('wap')">WAP 页游</button>
-        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="h5-web" onclick="setCategory('h5-web')">H5 页游</button>
-        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="h5-game" onclick="setCategory('h5-game')">H5 游戏</button>
-        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="flash" onclick="setCategory('flash')">Flash 游戏</button>
-        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="other" onclick="setCategory('other')">其他</button>
+        <button class="game-tab active" type="button" role="tab" aria-selected="true" data-category="all" onclick="setCategory('all', true)"><span>全部</span></button>
+        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="wap" onclick="setCategory('wap', true)"><span>WAP 页游</span></button>
+        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="h5-web" onclick="setCategory('h5-web', true)"><span>H5 页游</span></button>
+        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="h5-game" onclick="setCategory('h5-game', true)"><span>H5 游戏</span></button>
+        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="flash" onclick="setCategory('flash', true)"><span>Flash 游戏</span></button>
+        <button class="game-tab" type="button" role="tab" aria-selected="false" data-category="other" onclick="setCategory('other', true)"><span>其他</span></button>
     </nav>
-    <input id="gameSearch" type="text" placeholder="请输入要搜索的游戏名" oninput="changeKey(this)">
-    <ul class="page" id="gameList"></ul>
-    <div class="">更新时间26.02.23</div>
+    <main>
+        <div class="search-wrap">
+            <input id="gameSearch" type="search" placeholder="搜索游戏名称或编号" aria-label="搜索游戏名称或编号" oninput="changeKey(this)">
+        </div>
+        <ul class="page" id="gameList" aria-live="polite"></ul>
+    </main>
+    <footer class="updated-at">更新时间 2026.02.23</footer>
     <script>
     var siteData = null;
     var allGameList = [];
@@ -84,17 +46,17 @@
     function appendGames(games) {
         games.forEach(function(game) {
             if (game.isStop == 1) return;
-            var item = document.createElement('li');
+            var item = document.createElement('li'); item.className = 'game-item';
             var id = document.createElement('span');
             id.className = 'game-id'; id.textContent = game.gameId; item.appendChild(id);
             if (game.isHot == 1) {
-                var hot = document.createElement('img'); hot.src = './assets/hot.gif'; hot.alt = ''; item.appendChild(hot);
+                var hot = document.createElement('img'); hot.className = 'game-hot'; hot.src = './assets/hot.gif'; hot.alt = '热门'; item.appendChild(hot);
             }
             item.appendChild(document.createTextNode(' '));
             var link = document.createElement('a');
-            link.href = game.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = game.gameName;
+            link.className = 'game-link'; link.href = game.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = game.gameName;
             item.appendChild(link);
-            if (game.isClassic == 1) item.appendChild(document.createTextNode('📀'));
+            if (game.isClassic == 1) { var classic = document.createElement('span'); classic.className = 'classic-mark'; classic.textContent = '经典'; item.appendChild(classic); }
             uiGameList.appendChild(item);
         });
     }
@@ -117,14 +79,26 @@
             var empty = document.createElement('li'); empty.className = 'empty-list';
             empty.textContent = '没有找到匹配的游戏'; uiGameList.appendChild(empty);
         }
+        var footer = document.createElement('li'); footer.className = 'list-footer directory-footer';
         if (siteData.qqGroup) {
-            var contact = document.createElement('li');
-            contact.textContent = '如果您有新的游戏提交或者地址变更可联系Q群.' + siteData.qqGroup;
-            uiGameList.appendChild(contact);
+            var qqLink = document.createElement('a');
+            qqLink.className = 'footer-icon-link';
+            qqLink.href = 'mqqapi://card/show_pslcard?src_type=internal&version=1&card_type=group&uin=' + encodeURIComponent(siteData.qqGroup);
+            qqLink.setAttribute('aria-label', '打开QQ群 ' + siteData.qqGroup);
+            qqLink.title = 'QQ群 ' + siteData.qqGroup;
+            qqLink.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a8 8 0 0 0-4.8 14.4L6.5 21l4.2-1.8A8 8 0 1 0 12 3Z"/><path d="M9 10.1c0-1.7 1.2-2.8 3-2.8s3 1.1 3 2.8v3.7c0 .8-.5 1.3-1.2 1.3-.6 0-1-.3-1.2-.9h-1.2c-.2.6-.6.9-1.2.9-.7 0-1.2-.5-1.2-1.3v-3.7Z"/></svg>';
+            footer.appendChild(qqLink);
         }
-        var github = document.createElement('li');
-        github.innerHTML = '访问<a href="https://github.com/wap2008/wap2008.github.io" target="_blank" rel="noopener">Github</a>';
-        uiGameList.appendChild(github);
+        var github = document.createElement('a');
+        github.className = 'footer-icon-link';
+        github.href = 'https://github.com/wap2008/wap2008.github.io';
+        github.target = '_blank';
+        github.rel = 'noopener';
+        github.setAttribute('aria-label', '访问 GitHub 项目');
+        github.title = 'GitHub';
+        github.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.5 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2.1V22c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg>';
+        footer.appendChild(github);
+        uiGameList.appendChild(footer);
     }
 
     function setCategory(category, updateAddress) {
