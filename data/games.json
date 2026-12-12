@@ -17,7 +17,7 @@
     {
       "gameId": "003",
       "isHot": 1,
-      "url": "http://txz.17xygame.cn",
+      "url": "http://dygame.net/loginh.php",
       "gameName": "地狱之门",
       "isClassic": 1,
       "category": "wap"
@@ -37,7 +37,7 @@
     },
     {
       "gameId": "006",
-      "url": "http://tmsg.n6game.cn/",
+      "url": "http://tmsg.tmyou.cn",
       "gameName": "(妞妞游戏)天命三国",
       "isStop": 1,
       "category": "wap"
@@ -1767,7 +1767,7 @@
       "gameId": "416",
       "url": "https://pet.miiida.com/",
       "gameName": "宠物派",
-      "category": "h5-game"
+      "category": "h5-web"
     },
     {
       "gameId": "417",
